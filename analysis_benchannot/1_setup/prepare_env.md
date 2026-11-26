@@ -6,7 +6,7 @@ Create the locked environment:
 conda-lock install --name benchannot 1_setup/conda-lock.yml
 ```
 
-Activate it and install BenchAnnot in editable mode:
+Go to ./analysis_benchannot folder. Activate and install BenchAnnot in editable mode:
 
 ```bash
 conda activate benchannot

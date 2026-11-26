@@ -1,6 +1,8 @@
 __pycache__/
 *.pyc
 *.egg-info/
+*.tar.gz
+./data
 
 # Agent-local configuration and generated support files
 .opencode/
