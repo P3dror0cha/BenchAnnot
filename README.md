@@ -204,3 +204,10 @@ The eukaryotic workflow is the validated active path. The prokaryotic notebooks
 now use the same explicit dataset and output namespaces, while scientific
 correctness and reproducibility priorities for a future pass remain listed in
 [`analysis_benchannot/docs/prokaryotic-roadmap.md`](analysis_benchannot/docs/prokaryotic-roadmap.md).
+
+
+### Datasets
+
+Access Zenodo to download the RefSeq genomes used and the Data generated from the Nextflow pipeline.
+
+https://doi.org/10.5281/zenodo.24354104
