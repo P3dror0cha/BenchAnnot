@@ -164,7 +164,7 @@ process KOFAMSCAN {
       --ko-list /database/ko_list \
       --tmp-dir "\$PWD/kofam_tmp" \
       -f detail-tsv \
-      --report-unannotated \
+      --no-report-unannotated \
       ${proteins} \
       -o ${sample_id}.kofam.txt
     """
